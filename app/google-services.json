@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "512102042723",
+    "firebase_url": "https://doan-gia-y-vien-default-rtdb.firebaseio.com",
+    "project_id": "doan-gia-y-vien",
+    "storage_bucket": "doan-gia-y-vien.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512102042723:android:cada7e1130f16c76a03c56",
+        "android_client_info": {
+          "package_name": "vn.doangiayvien"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD43GpFL6ULbp5U-rfmfRlIhwT48LRE1v0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
